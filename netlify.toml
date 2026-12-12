@@ -1,0 +1,11 @@
+# Конфигурация для публикации через Git (Netlify сам запустит сборку).
+# Для Drag & Drop эта папка не нужна: там загружается готовая папка
+# Netlify_Deploy_Tihiy_Zhar, где index.html уже лежит в корне.
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  # Vite 8 требует Node 20.19+ / 22+
+  NODE_VERSION = "22"
